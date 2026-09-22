@@ -20,3 +20,9 @@
     * Is Dashing (is_dashing)
 ## 22/09/2026
 * Just changed platforming
+* Moved Origin Point variable to values.py
+
+## 23/09/2026
+* Floor level and Origin Point automatically adapts to level height
+* Converted 'from values import *' in main.py to 'import values' to adapt to the new variable floor levels and origin points
+* Added Known Bugs section to changelog.md
