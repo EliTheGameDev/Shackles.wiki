@@ -9,5 +9,5 @@ _Shackles_ is a **sword-based platformer with roguelite elements**. Explore in a
 * Fight difficult and dynamic bosses, including the **added challenge** of minibosses
 ## Plans & Development
 I'm hoping to release _Shackles_ in **Early 2027**, but keep in mind I'm still a schoolkid with a life outside of this project.
-Ok, update. I'm probably gonna release it in either **Late 2027** or **Early 2028**. I was a *tad* ambitious.
+> Ok, update. I'm probably gonna release it in either **Late 2027** or **Early 2028**. I was a *tad* ambitious.
 ### Thanks for looking into this project :)
