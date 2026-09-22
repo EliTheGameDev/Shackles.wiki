@@ -26,3 +26,5 @@
 * Floor level and Origin Point automatically adapts to level height
 * Converted 'from values import *' in main.py to 'import values' to adapt to the new variable floor levels and origin points
 * Added Known Bugs section to changelog.md
+* Added Arrow Sprite
+> Currently Implementing Archer
