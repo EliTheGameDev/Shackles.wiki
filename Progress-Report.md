@@ -6,6 +6,7 @@
 * Added Beta Keybind Functionality
 * Renamed Player's 'Jump Speed' to 'Jump Power'
 * Created a 2nd Iteration of Sword Pieces that are 'As Pieces' rather than 'As Items'
+* Created a load_image function to safely and effectively load images
 * Added 'as_piece' to Sword Piece optional variable
 * Added the following variables to the Player:
     * Base Jump Power (base_jump_power)
@@ -18,6 +19,7 @@
     * Dash Duration (dash_duration)
     * Dash Delay (dash_delay)
     * Is Dashing (is_dashing)
+
 ## 22/09/2026
 * Just changed platforming
 * Moved Origin Point variable to values.py
@@ -32,3 +34,7 @@
 * Player now returns to origin point upon death
 * Increased Enemy Cap
 * Significantly reduced enemy spawn chance to emulate previous spawn rates at wider spawn areas
+* Created Phantom Archer Sprite, and functionality for him and his bow (just a normal bow rn)
+
+## 24/09/2026
+* Updated Arrow hitbox to fit image
