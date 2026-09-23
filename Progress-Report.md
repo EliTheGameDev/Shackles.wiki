@@ -37,4 +37,6 @@
 * Created Phantom Archer Sprite, and functionality for him and his bow (just a normal bow rn)
 
 ## 24/09/2026
-* Updated Arrow hitbox to fit image
+* Updated Arrow and Sword hitboxes to fit image
+* Arrow now faces down when prominently falling
+* Chests are now 1-use
