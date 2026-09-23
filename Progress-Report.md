@@ -27,4 +27,8 @@
 * Converted 'from values import *' in main.py to 'import values' to adapt to the new variable floor levels and origin points
 * Added Known Bugs section to changelog.md
 * Added Arrow Sprite
-> Currently Implementing Archer
+* Implemented Archer, Bow, and Projectile Classes
+* Reduced Lag by limiting enemy spawning to nearby platforms
+* Player now returns to origin point upon death
+* Increased Enemy Cap
+* Significantly reduced enemy spawn chance to emulate previous spawn rates at wider spawn areas
